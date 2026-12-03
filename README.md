@@ -1,9 +1,22 @@
 # HOPE SSO Shortcut
 
-An unofficial Chrome extension for Future University Hakodate. When you open HOPE while signed out, this extension automatically clicks the login link and selects the sign-in option for students and faculty. You will still need to complete the sign-in process on the SSO page yourself.
+公立はこだて未来大学の HOPE (https://hope.fun.ac.jp/) へのログイン操作を簡略化するブラウザ拡張機能です。
 
-## Installation
+ログアウトした状態で HOPE を開くと、この拡張機能が自動的に「ログイン」リンクをクリックし、「未来大の学生・教職員」を選択します。
 
-1. Open `chrome://extensions` and enable Developer mode.
-2. Click Load unpacked and select the repository folder containing `manifest.json`.
-3. Open HOPE
+SSO ページでのログイン操作はユーザー自身が行なう必要があります。1Password などのパスワードマネージャーによる自動入力を利用することで、ログイン操作をさらに簡略化できます。
+
+## インストールする
+
+Google Chrome を使う場合の手順：
+
+1. このリポジトリをクローンまたはダウンロードする
+2. ブラウザで拡張機能の管理画面（`chrome://extensions`）を開く
+3. 「デベロッパーモード」を有効にする
+4. 「パッケージ化されていない拡張機能を読み込む」を押す
+5. ダウンロードしたリポジトリのフォルダを選択する
+6. 拡張機能が追加されるので、ログアウトした状態で HOPE を開いて動作を確認する
+
+## ライセンス
+
+[MIT License](LICENSE)
